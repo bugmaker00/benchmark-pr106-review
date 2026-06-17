@@ -1,0 +1,43 @@
+finding_id,severity,finding_description,status,commit_sha,commit_message,commit_wave,relation
+N/A,N/A,Foundational / merge / doc work,landed,20c9fc72,Document student_sim_stability cleanup plan and outcomes,Doc,foundational
+N/A,N/A,Foundational / merge / doc work,landed,23cb7bcc,Add per-judge alignment computation in compute_human_agreement,Foundational,foundational
+N/A,N/A,Foundational / merge / doc work,landed,2de102d0,Merge origin/dev into ewan: judge validation Stage 3 gate + student-sim stability deliverables,Merge,foundational
+N/A,N/A,Foundational / merge / doc work,landed,54f9cb07,Rename rubric taxonomy to S/J family (data layer),Foundational,foundational
+N/A,N/A,Foundational / merge / doc work,landed,5e9a9969,Refresh failure_taxonomy_stats.json after L6 top-N fix,Wave 2,foundational
+N/A,N/A,Foundational / merge / doc work,landed,a45a2e8b,"Phase B: extend human-alignment pilot to N=157 with stratified per-(dim,persona,model) sampling",Foundational,foundational
+N/A,N/A,Foundational / merge / doc work,landed,d4d3c81a,Drop Panel-2 aggregate; emit pgfplots + CSV for student-sim charts,Foundational,foundational
+N/A,N/A,Foundational / merge / doc work,landed,d7133edc,Compute per-turn 95% CI for d3_curves and truncate to canonical 7 turns,Foundational,foundational
+N/A,N/A,Foundational / merge / doc work,landed,f485720d,"Revert ""Refresh failure_taxonomy_stats.json after L6 top-N fix""",Wave 2,foundational
+Followup #1,Followup,Emit basenames for human_alignment artifact path fields,landed,286c4035,Emit basenames for human_alignment artifact path fields,Followups,addresses
+Followup #2,Followup,Rename panel-aggregate field maps (PANEL_AGG_*),landed,562ee4a4,Rename panel-aggregate field maps for semantic clarity,Followups,addresses
+Followup #3,Followup,Refresh stale live judge_inputs/,deferred,N/A,N/A,N/A,n/a
+H1,High,Delete migration scripts; keep LEGACY_RUBRIC_ID_BY_ID,landed,b2c9454b,Clean up retired stability migration code,Wave 1,addresses
+H2,High,Phase B scripts → CLI subcommand,landed,217d14f8,Merge human alignment extension into CLI,Wave 1,addresses
+H3,High,"Fix ""control"" vs ""S6"" mismatch",landed,38bbba08,Fix S6 human alignment sampling keys,Wave 1,addresses
+H4,High,Hardcoded absolute BENCH path,mooted,N/A,N/A,N/A,n/a
+H5,High,Private API reach (_write_llm_label_snapshot),mooted,N/A,N/A,N/A,n/a
+L1,Low,Literal records = {…} initializer,landed,bd7ef79b,Apply Wave 2B cleanup fixes,Wave 2,addresses
+L10,Low,Extract flatten_evaluations_by_eval_id,landed,c4d2031f,Extract human alignment eval-id flattening helper,Wave 2,addresses
+L11,Low,Module-import load_server_env,out_of_scope,N/A,N/A,N/A,n/a
+L12,Low,Renderer hand-rolled JSON I/O,out_of_scope,N/A,N/A,N/A,n/a
+L13,Low,Narration-only comments,landed,eac1d09d,Remove narration-only comments,Wave 1,addresses
+L14,Low,Paper export filename manifest,deferred,N/A,N/A,N/A,n/a
+L15,Low,Collapse 3 dimension-field maps,not_actionable,562ee4a4,Rename panel-aggregate field maps for semantic clarity,Followups,cosmetic_rename
+L2,Low,Duplicate _per_turn_fidelity function,landed,bd7ef79b,Apply Wave 2B cleanup fixes,Wave 2,addresses
+L3,Low,d3_control_outputs running counter,landed,bd7ef79b,Apply Wave 2B cleanup fixes,Wave 2,addresses
+L4,Low,_aggregate_b1 parallel accumulators,deferred,N/A,N/A,N/A,n/a
+L5,Low,Single-walk per dim in report aggregators,deferred,N/A,N/A,N/A,n/a
+L6,Low,top_examples heapq fix,landed,bd7ef79b,Apply Wave 2B cleanup fixes,Wave 2,addresses
+L7,Low,_status_block lifecycle-safe getattr,landed,bd7ef79b,Apply Wave 2B cleanup fixes,Wave 2,addresses
+L8,Low,_load_task exact-stem match,landed,bd7ef79b,Apply Wave 2B cleanup fixes,Wave 2,addresses
+L9,Low,Dead constants _STABILITY_DIMENSIONS / _VALIDITY_DIMENSIONS / _SYSTEM_LABELS,landed,b2c9454b,Clean up retired stability migration code,Wave 1,addresses
+M1,Medium,Single source of truth for panel-3 judges,landed,e0f8e21d,Centralize panel judge labels,Wave 2,addresses
+M2,Medium,Pre-index hot paths across pipeline stages,landed,605fc647,Load conversations once for the conversation-based renderers,Wave 3 M2,addresses
+M2,Medium,Pre-index hot paths across pipeline stages,landed,7ae76464,Glob each judge dir once in aggregate_multi_judge,Wave 3 M2,addresses
+M2,Medium,Pre-index hot paths across pipeline stages,landed,9debfea1,Pre-index secondary/tertiary judge outputs in aggregate,Wave 3 M2,addresses
+M2,Medium,Pre-index hot paths across pipeline stages,landed,f45dd1ca,Pre-index judge_inputs/ in validate() to avoid N+1 reads,Wave 3 M2,addresses
+M3,Medium,Collapse 7 per-table modules into KeyedScoreTable,deferred,N/A,N/A,N/A,n/a
+M4,Medium,Collapse 5 conversation-based renderers into one driver,deferred,N/A,N/A,N/A,n/a
+M5,Medium,cli.py argparse rewrite,deferred,N/A,N/A,N/A,n/a
+M6,Medium,Un-concat LEGACY_RUBRIC_ID_BY_ID literals,landed,b2c9454b,Clean up retired stability migration code,Wave 1,bundled
+M7,Medium,Reimplemented helpers in scripts,mooted,N/A,N/A,N/A,n/a

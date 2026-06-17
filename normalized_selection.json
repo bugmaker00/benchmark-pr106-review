@@ -1,0 +1,454 @@
+{
+  "review": {
+    "pr_number": 106,
+    "pr_title": "student_sim_stability: ship v7.0 experiment + Wave 1/2/3-M2 cleanup",
+    "source_branch": "ewan",
+    "target_branch": "dev",
+    "head_commit": "20c9fc72676f1bad338e93a9a87ad026f3ba1f9f",
+    "merge_commit": "564e1036bee3ce87a2323fb26a2fed5f60e0a34b",
+    "merge_base": "90ac5d051affc29341a7f30feed87fcf02eb612e",
+    "review_branch": "review/pr-106-student-sim-stability"
+  },
+  "normalized_selection": {
+    "selected_findings": [
+      "H1",
+      "H2",
+      "H3",
+      "M1",
+      "M2",
+      "M6",
+      "L1",
+      "L2",
+      "L3",
+      "L6",
+      "L7",
+      "L8",
+      "L9",
+      "L10",
+      "L13",
+      "Followup #1",
+      "Followup #2"
+    ],
+    "selected_commits": [
+      "d4d3c81a",
+      "d7133edc",
+      "2de102d0",
+      "23cb7bcc",
+      "a45a2e8b",
+      "54f9cb07",
+      "b2c9454b",
+      "38bbba08",
+      "217d14f8",
+      "eac1d09d",
+      "e0f8e21d",
+      "bd7ef79b",
+      "5e9a9969",
+      "c4d2031f",
+      "f485720d",
+      "286c4035",
+      "562ee4a4",
+      "f45dd1ca",
+      "9debfea1",
+      "7ae76464",
+      "605fc647",
+      "20c9fc72"
+    ],
+    "deferred_findings": [
+      "M3",
+      "M4",
+      "M5",
+      "L4",
+      "L5",
+      "L14",
+      "Followup #3"
+    ],
+    "mooted_findings": [
+      "H4",
+      "H5",
+      "M7"
+    ],
+    "out_of_scope_findings": [
+      "L11",
+      "L12"
+    ],
+    "not_actionable_findings": [
+      "L15"
+    ]
+  },
+  "findings": [
+    {
+      "id": "H1",
+      "severity": "High",
+      "description": "Delete migration scripts; keep LEGACY_RUBRIC_ID_BY_ID",
+      "status": "landed",
+      "commits": [
+        "b2c9454b"
+      ]
+    },
+    {
+      "id": "H2",
+      "severity": "High",
+      "description": "Phase B scripts → CLI subcommand",
+      "status": "landed",
+      "commits": [
+        "217d14f8"
+      ]
+    },
+    {
+      "id": "H3",
+      "severity": "High",
+      "description": "Fix \"control\" vs \"S6\" mismatch",
+      "status": "landed",
+      "commits": [
+        "38bbba08"
+      ]
+    },
+    {
+      "id": "H4",
+      "severity": "High",
+      "description": "Hardcoded absolute BENCH path",
+      "status": "mooted",
+      "mooted_by": "H2",
+      "commits": []
+    },
+    {
+      "id": "H5",
+      "severity": "High",
+      "description": "Private API reach (_write_llm_label_snapshot)",
+      "status": "mooted",
+      "mooted_by": "H2",
+      "commits": []
+    },
+    {
+      "id": "M1",
+      "severity": "Medium",
+      "description": "Single source of truth for panel-3 judges",
+      "status": "landed",
+      "commits": [
+        "e0f8e21d"
+      ]
+    },
+    {
+      "id": "M2",
+      "severity": "Medium",
+      "description": "Pre-index hot paths across pipeline stages",
+      "status": "landed",
+      "commits": [
+        "f45dd1ca",
+        "9debfea1",
+        "7ae76464",
+        "605fc647"
+      ]
+    },
+    {
+      "id": "M3",
+      "severity": "Medium",
+      "description": "Collapse 7 per-table modules into KeyedScoreTable",
+      "status": "deferred",
+      "commits": []
+    },
+    {
+      "id": "M4",
+      "severity": "Medium",
+      "description": "Collapse 5 conversation-based renderers into one driver",
+      "status": "deferred",
+      "commits": []
+    },
+    {
+      "id": "M5",
+      "severity": "Medium",
+      "description": "cli.py argparse rewrite",
+      "status": "deferred",
+      "commits": []
+    },
+    {
+      "id": "M6",
+      "severity": "Medium",
+      "description": "Un-concat LEGACY_RUBRIC_ID_BY_ID literals",
+      "status": "landed",
+      "commits": [
+        "b2c9454b"
+      ],
+      "bundled": true
+    },
+    {
+      "id": "M7",
+      "severity": "Medium",
+      "description": "Reimplemented helpers in scripts",
+      "status": "mooted",
+      "mooted_by": "H2",
+      "commits": []
+    },
+    {
+      "id": "L1",
+      "severity": "Low",
+      "description": "Literal records = {…} initializer",
+      "status": "landed",
+      "commits": [
+        "bd7ef79b"
+      ]
+    },
+    {
+      "id": "L2",
+      "severity": "Low",
+      "description": "Duplicate _per_turn_fidelity function",
+      "status": "landed",
+      "commits": [
+        "bd7ef79b"
+      ]
+    },
+    {
+      "id": "L3",
+      "severity": "Low",
+      "description": "d3_control_outputs running counter",
+      "status": "landed",
+      "commits": [
+        "bd7ef79b"
+      ]
+    },
+    {
+      "id": "L4",
+      "severity": "Low",
+      "description": "_aggregate_b1 parallel accumulators",
+      "status": "deferred",
+      "commits": []
+    },
+    {
+      "id": "L5",
+      "severity": "Low",
+      "description": "Single-walk per dim in report aggregators",
+      "status": "deferred",
+      "commits": []
+    },
+    {
+      "id": "L6",
+      "severity": "Low",
+      "description": "top_examples heapq fix",
+      "status": "landed",
+      "commits": [
+        "bd7ef79b"
+      ]
+    },
+    {
+      "id": "L7",
+      "severity": "Low",
+      "description": "_status_block lifecycle-safe getattr",
+      "status": "landed",
+      "commits": [
+        "bd7ef79b"
+      ]
+    },
+    {
+      "id": "L8",
+      "severity": "Low",
+      "description": "_load_task exact-stem match",
+      "status": "landed",
+      "commits": [
+        "bd7ef79b"
+      ]
+    },
+    {
+      "id": "L9",
+      "severity": "Low",
+      "description": "Dead constants _STABILITY_DIMENSIONS / _VALIDITY_DIMENSIONS / _SYSTEM_LABELS",
+      "status": "landed",
+      "commits": [
+        "b2c9454b"
+      ]
+    },
+    {
+      "id": "L10",
+      "severity": "Low",
+      "description": "Extract flatten_evaluations_by_eval_id",
+      "status": "landed",
+      "commits": [
+        "c4d2031f"
+      ]
+    },
+    {
+      "id": "L11",
+      "severity": "Low",
+      "description": "Module-import load_server_env",
+      "status": "out_of_scope",
+      "commits": []
+    },
+    {
+      "id": "L12",
+      "severity": "Low",
+      "description": "Renderer hand-rolled JSON I/O",
+      "status": "out_of_scope",
+      "commits": []
+    },
+    {
+      "id": "L13",
+      "severity": "Low",
+      "description": "Narration-only comments",
+      "status": "landed",
+      "commits": [
+        "eac1d09d"
+      ]
+    },
+    {
+      "id": "L14",
+      "severity": "Low",
+      "description": "Paper export filename manifest",
+      "status": "deferred",
+      "commits": []
+    },
+    {
+      "id": "L15",
+      "severity": "Low",
+      "description": "Collapse 3 dimension-field maps",
+      "status": "not_actionable",
+      "commits": [
+        "562ee4a4"
+      ],
+      "notes": "Case B: maps encode different semantics; cosmetic rename instead"
+    },
+    {
+      "id": "Followup #1",
+      "severity": "Followup",
+      "description": "Emit basenames for human_alignment artifact path fields",
+      "status": "landed",
+      "commits": [
+        "286c4035"
+      ]
+    },
+    {
+      "id": "Followup #2",
+      "severity": "Followup",
+      "description": "Rename panel-aggregate field maps (PANEL_AGG_*)",
+      "status": "landed",
+      "commits": [
+        "562ee4a4"
+      ]
+    },
+    {
+      "id": "Followup #3",
+      "severity": "Followup",
+      "description": "Refresh stale live judge_inputs/",
+      "status": "deferred",
+      "commits": []
+    }
+  ],
+  "commits": [
+    {
+      "sha": "d4d3c81a",
+      "message": "Drop Panel-2 aggregate; emit pgfplots + CSV for student-sim charts",
+      "wave": "Foundational"
+    },
+    {
+      "sha": "d7133edc",
+      "message": "Compute per-turn 95% CI for d3_curves and truncate to canonical 7 turns",
+      "wave": "Foundational"
+    },
+    {
+      "sha": "2de102d0",
+      "message": "Merge origin/dev into ewan: judge validation Stage 3 gate + student-sim stability deliverables",
+      "wave": "Merge"
+    },
+    {
+      "sha": "23cb7bcc",
+      "message": "Add per-judge alignment computation in compute_human_agreement",
+      "wave": "Foundational"
+    },
+    {
+      "sha": "a45a2e8b",
+      "message": "Phase B: extend human-alignment pilot to N=157 with stratified per-(dim,persona,model) sampling",
+      "wave": "Foundational"
+    },
+    {
+      "sha": "54f9cb07",
+      "message": "Rename rubric taxonomy to S/J family (data layer)",
+      "wave": "Foundational"
+    },
+    {
+      "sha": "b2c9454b",
+      "message": "Clean up retired stability migration code",
+      "wave": "Wave 1"
+    },
+    {
+      "sha": "38bbba08",
+      "message": "Fix S6 human alignment sampling keys",
+      "wave": "Wave 1"
+    },
+    {
+      "sha": "217d14f8",
+      "message": "Merge human alignment extension into CLI",
+      "wave": "Wave 1"
+    },
+    {
+      "sha": "eac1d09d",
+      "message": "Remove narration-only comments",
+      "wave": "Wave 1"
+    },
+    {
+      "sha": "e0f8e21d",
+      "message": "Centralize panel judge labels",
+      "wave": "Wave 2"
+    },
+    {
+      "sha": "bd7ef79b",
+      "message": "Apply Wave 2B cleanup fixes",
+      "wave": "Wave 2"
+    },
+    {
+      "sha": "5e9a9969",
+      "message": "Refresh failure_taxonomy_stats.json after L6 top-N fix",
+      "wave": "Wave 2"
+    },
+    {
+      "sha": "c4d2031f",
+      "message": "Extract human alignment eval-id flattening helper",
+      "wave": "Wave 2"
+    },
+    {
+      "sha": "f485720d",
+      "message": "Revert \"Refresh failure_taxonomy_stats.json after L6 top-N fix\"",
+      "wave": "Wave 2"
+    },
+    {
+      "sha": "286c4035",
+      "message": "Emit basenames for human_alignment artifact path fields",
+      "wave": "Followups"
+    },
+    {
+      "sha": "562ee4a4",
+      "message": "Rename panel-aggregate field maps for semantic clarity",
+      "wave": "Followups"
+    },
+    {
+      "sha": "f45dd1ca",
+      "message": "Pre-index judge_inputs/ in validate() to avoid N+1 reads",
+      "wave": "Wave 3 M2"
+    },
+    {
+      "sha": "9debfea1",
+      "message": "Pre-index secondary/tertiary judge outputs in aggregate",
+      "wave": "Wave 3 M2"
+    },
+    {
+      "sha": "7ae76464",
+      "message": "Glob each judge dir once in aggregate_multi_judge",
+      "wave": "Wave 3 M2"
+    },
+    {
+      "sha": "605fc647",
+      "message": "Load conversations once for the conversation-based renderers",
+      "wave": "Wave 3 M2"
+    },
+    {
+      "sha": "20c9fc72",
+      "message": "Document student_sim_stability cleanup plan and outcomes",
+      "wave": "Doc"
+    }
+  ],
+  "summary": {
+    "total_review_items": 30,
+    "landed": 17,
+    "deferred": 7,
+    "mooted": 3,
+    "out_of_scope": 2,
+    "not_actionable": 1
+  }
+}
